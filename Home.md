@@ -36,7 +36,7 @@ This repository contains Terraform scripts responsible for provisioning AWS infr
 
 **Files Included:**
 
-- **`main.tf`**: Core Terraform configuration responsible for:
+- **`provisioning.tf`**: Core Terraform configuration responsible for:
   - AWS S3 Bucket creation
   - AWS RDS PostgreSQL Database setup (Free tier compatible)
   - AWS Lambda function deployment
